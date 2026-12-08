@@ -1,339 +1,548 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Victoria Hoffmann — Product Design, Mechanical Engineering and Industrial Development.">
-  <title>Victoria Hoffmann | Design & Engineering</title>
+  <meta name="description" content="Portfolio de Victoria Hoffmann. Diseño de productos, ingeniería mecánica y desarrollo de soluciones industriales.">
+  <title>Victoria Hoffmann — Design & Engineering</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
+  <!-- NAVIGATION -->
   <header class="header">
-    <a class="logo" href="#inicio">VH<span>.</span></a>
-    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <a href="#home" class="logo">VH<span>.</span></a>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
     <nav class="nav">
-      <a href="#proyectos">Proyectos</a>
-      <a href="#perfil">Perfil</a>
-      <a href="#formacion">Formación</a>
-      <a href="#contacto" class="nav-cta">Contacto ↗</a>
+      <a href="#home">Inicio</a>
+      <a href="#about">Sobre mí</a>
+      <a href="#projects">Proyectos</a>
+      <a href="#process">Proceso</a>
+      <a href="#contact" class="nav-contact">Contacto ↗</a>
     </nav>
   </header>
 
+
   <main>
+
     <!-- HERO -->
-    <section class="hero section" id="inicio">
-      <div class="hero-content">
-        <p class="eyebrow"><span class="dot"></span> BUENOS AIRES, ARGENTINA · PORTFOLIO 2027</p>
-        <h1>Designing<br>with purpose.<br><em>Engineering</em><br>what's next.</h1>
-        <p class="hero-description">
-          Soy Victoria Hoffmann. Diseñadora de Productos y estudiante de Ingeniería Mecánica.
-          Exploro la conexión entre diseño, tecnología e ingeniería para desarrollar productos
-          y soluciones industriales.
-        </p>
-        <div class="hero-buttons">
-          <a href="#proyectos" class="button-primary">Ver proyectos <span>↓</span></a>
-          <a href="#perfil" class="button-text">Sobre mí ↗</a>
+    <section class="hero section-padding" id="home">
+
+      <div class="hero-top">
+        <span>PRODUCT DESIGN & ENGINEERING</span>
+        <span class="hero-line"></span>
+        <span>BUENOS AIRES · ARGENTINA</span>
+      </div>
+
+      <div class="hero-main">
+
+        <div class="hero-copy">
+          <p class="eyebrow reveal">PORTFOLIO · 2027</p>
+
+          <h1 class="hero-title reveal">
+            PORT<br>
+            <span>FOLIO.</span>
+          </h1>
+
+          <div class="hero-description reveal">
+            <h2>
+              Diseño y desarrollo de
+              <em>soluciones</em> que conectan
+              tecnología e industria.
+            </h2>
+
+            <div class="small-line"></div>
+
+            <p>
+              Soy Victoria Hoffmann, Diseñadora de Productos y estudiante
+              de Ingeniería Mecánica. Me interesa el desarrollo de productos,
+              máquinas y soluciones técnicas para la industria.
+            </p>
+
+            <a href="#projects" class="text-link">
+              EXPLORAR PROYECTOS <span>↗</span>
+            </a>
+          </div>
         </div>
-        <div class="hero-data">
-          <div><span>01</span><p>Product<br>Development</p></div>
-          <div><span>02</span><p>Mechanical<br>Design</p></div>
-          <div><span>03</span><p>3D Modeling<br>& CAD</p></div>
+
+        <div class="hero-image-wrap reveal">
+          <img
+            src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=85"
+            alt="Entorno de ingeniería y desarrollo tecnológico"
+            class="hero-image"
+          >
+
+          <div class="image-caption">
+            <span>DESIGN MEETS ENGINEERING</span>
+            <span>01 — 04</span>
+          </div>
+
+          <div class="hero-stamp">
+            <span>THOUGHTFUL DESIGN</span>
+            <strong>VH</strong>
+            <span>TECHNICAL DEVELOPMENT</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- INTRO STATS -->
+      <div class="stats-bar reveal">
+        <div class="stat">
+          <span class="stat-icon">✳</span>
+          <div>
+            <strong>01</strong>
+            <small>PRODUCT DESIGN<br>DEGREE</small>
+          </div>
+        </div>
+
+        <div class="stat">
+          <span class="stat-icon">◇</span>
+          <div>
+            <strong>3D</strong>
+            <small>MODELING &<br>DEVELOPMENT</small>
+          </div>
+        </div>
+
+        <div class="stat">
+          <span class="stat-icon">⌘</span>
+          <div>
+            <strong>DATA</strong>
+            <small>ANALYSIS &<br>TECHNOLOGY</small>
+          </div>
+        </div>
+
+        <div class="stat">
+          <span class="stat-icon">↗</span>
+          <div>
+            <strong>2027</strong>
+            <small>MECHANICAL<br>ENGINEERING</small>
+          </div>
         </div>
       </div>
 
-      <div class="hero-visual">
-        <div class="visual-top"><span>VH / PORTFOLIO</span><span>DESIGN × ENGINEERING</span></div>
-        <div class="visual-grid"></div>
-        <div class="technical-object">
-          <div class="object-circle"></div>
-          <div class="object-inner"></div>
-          <div class="object-axis"></div>
-          <div class="object-base"></div>
-          <span class="dimension dimension-top">Ø 120</span>
-          <span class="dimension dimension-side">01 / 04</span>
-        </div>
-        <div class="visual-bottom">
-          <span>FORM FOLLOWS FUNCTION</span>
-          <span>FIG. 001</span>
-        </div>
-      </div>
     </section>
 
-    <!-- STATEMENT -->
-    <section class="statement">
-      <div class="section statement-inner">
-        <span class="eyebrow">ÁREAS DE INTERÉS</span>
-        <div class="statement-items">
-          <span>Diseño de productos</span>
-          <span>Ingeniería mecánica</span>
-          <span>Desarrollo industrial</span>
-          <span>Energía & Oil / Gas</span>
-        </div>
-      </div>
-    </section>
 
     <!-- PROJECTS -->
-    <section class="projects section" id="proyectos">
-      <div class="section-header">
+    <section class="projects-section section-padding" id="projects">
+
+      <div class="section-heading reveal">
         <div>
-          <p class="eyebrow">01 — TRABAJO SELECCIONADO</p>
-          <h2>Proyectos<span class="blue">.</span></h2>
+          <span class="eyebrow">01 / SELECTED WORKS</span>
+          <h2>Proyectos <em>seleccionados.</em></h2>
         </div>
-        <p class="section-intro">
-          Diseño, investigación y desarrollo. Una selección de proyectos académicos
-          y conceptuales que muestran distintas etapas del proceso.
+
+        <p>
+          Una selección de proyectos de diseño, desarrollo
+          de productos y exploración técnica.
         </p>
       </div>
 
-      <!-- PROJECT 01 -->
-      <article class="project project-large">
-        <div class="project-visual shell-visual">
-          <div class="project-number">01 / 04</div>
-          <div class="visual-placeholder">
-            <span>REEMPLAZAR POR RENDER DEL PROYECTO</span>
-            <small>Shell Recharge HUB · Vista general</small>
-          </div>
-          <div class="project-category">PRODUCT & SERVICE DESIGN</div>
-        </div>
-        <div class="project-details">
-          <div class="project-title-row">
+
+      <div class="projects-layout">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card project-large reveal">
+
+          <a href="#" class="project-image-link">
+            <div class="project-image-box">
+              <img
+                src="https://images.unsplash.com/photo-1597766353939-5d8d8d8f5d76?auto=format&fit=crop&w=1200&q=85"
+                alt="Estación de carga y movilidad eléctrica"
+                class="project-image"
+              >
+              <span class="project-number">01 / 04</span>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+
+          <div class="project-info">
             <div>
-              <p class="eyebrow">UNIVERSIDAD DE PALERMO · 2026</p>
+              <span class="project-category">DISEÑO DE PRODUCTO · INFRAESTRUCTURA</span>
               <h3>Shell Recharge HUB</h3>
+              <p>
+                Propuesta de una estación de carga para vehículos eléctricos,
+                integrando infraestructura, experiencia de usuario y espacio urbano.
+              </p>
             </div>
-            <span class="project-type">01</span>
+            <span class="project-year">2026</span>
           </div>
-          <p class="project-description">
-            Desarrollo de una propuesta de infraestructura para la carga de vehículos
-            eléctricos en un entorno urbano. El proyecto integró el análisis del espacio,
-            la experiencia del usuario y el diseño de un sistema de carga.
-          </p>
-          <div class="project-process">
-            <div><span>01</span><b>Investigación</b><p>Análisis del sitio, contexto urbano y necesidades de los usuarios.</p></div>
-            <div><span>02</span><b>Concepto</b><p>Organización del espacio y definición de la propuesta de servicio.</p></div>
-            <div><span>03</span><b>Desarrollo</b><p>Distribución de áreas, circulación y diseño de la infraestructura.</p></div>
-            <div><span>04</span><b>Resultado</b><p>Propuesta espacial, recorrido del usuario y presentación del proyecto.</p></div>
-          </div>
-          <div class="project-tags"><span>Diseño de servicios</span><span>Experiencia de usuario</span><span>Infraestructura</span><span>Modelado 3D</span></div>
-        </div>
-      </article>
 
-      <!-- PROJECT 02 -->
-      <article class="project">
-        <div class="project-visual furniture-visual">
-          <div class="project-number">02 / 04</div>
-          <div class="visual-placeholder">
-            <span>REEMPLAZAR POR RENDER DEL PRODUCTO</span>
-            <small>Estudio V · Mobiliario adaptable</small>
-          </div>
-          <div class="project-category">PRODUCT DEVELOPMENT</div>
-        </div>
-        <div class="project-details">
-          <div class="project-title-row">
+        </article>
+
+
+        <!-- PROJECT 2 -->
+        <article class="project-card reveal">
+
+          <a href="#" class="project-image-link">
+            <div class="project-image-box">
+              <img
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"
+                alt="Diseño de mobiliario e interiorismo"
+                class="project-image"
+              >
+              <span class="project-number">02 / 04</span>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+
+          <div class="project-info">
             <div>
-              <p class="eyebrow">UNIVERSIDAD DE PALERMO · 2026</p>
+              <span class="project-category">PRODUCT DESIGN · MOBILIARIO</span>
               <h3>Estudio V</h3>
+              <p>
+                Desarrollo conceptual de mobiliario adaptable,
+                explorando materialidad, funcionalidad y personalización.
+              </p>
             </div>
-            <span class="project-type">02</span>
+            <span class="project-year">2025</span>
           </div>
-          <p class="project-description">
-            Desarrollo conceptual de una línea de mobiliario adaptable, orientada
-            a responder a diferentes necesidades de uso mediante decisiones de
-            diseño, materialidad y personalización.
-          </p>
-          <div class="project-process">
-            <div><span>01</span><b>Investigación</b><p>Usuarios, hábitos y oportunidades de diseño.</p></div>
-            <div><span>02</span><b>Desarrollo</b><p>Exploración formal, dimensiones y configuración.</p></div>
-            <div><span>03</span><b>Materiales</b><p>Selección de materiales y criterios constructivos.</p></div>
-            <div><span>04</span><b>Propuesta</b><p>Desarrollo del producto y comunicación visual.</p></div>
-          </div>
-          <div class="project-tags"><span>Diseño de producto</span><span>Materiales</span><span>Modelado 3D</span><span>Desarrollo</span></div>
-        </div>
-      </article>
 
-      <!-- PROJECT 03 -->
-      <article class="project">
-        <div class="project-visual pump-visual">
-          <div class="project-number">03 / 04</div>
-          <div class="visual-placeholder">
-            <span>ESPACIO PARA FUTURO MODELO CAD</span>
-            <small>Bomba centrífuga · Proyecto conceptual</small>
-          </div>
-          <div class="project-category">MECHANICAL DESIGN · FUTURO PROYECTO</div>
-        </div>
-        <div class="project-details">
-          <div class="project-title-row">
+        </article>
+
+
+        <!-- PROJECT 3 -->
+        <article class="project-card reveal">
+
+          <a href="#" class="project-image-link">
+            <div class="project-image-box">
+              <img
+                src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=85"
+                alt="Desarrollo técnico y maquinaria"
+                class="project-image"
+              >
+              <span class="project-number">03 / 04</span>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+
+          <div class="project-info">
             <div>
-              <p class="eyebrow">PROYECTO PERSONAL · PLANIFICADO</p>
-              <h3>Bomba centrífuga industrial</h3>
+              <span class="project-category">MECHANICAL ENGINEERING · CONCEPTUAL</span>
+              <h3>Equipos industriales</h3>
+              <p>
+                Espacio para futuros proyectos de diseño mecánico,
+                modelado CAD y desarrollo de componentes industriales.
+              </p>
             </div>
-            <span class="project-type">03</span>
+            <span class="project-year">EN DESARROLLO</span>
           </div>
-          <p class="project-description">
-            Proyecto de portfolio orientado al estudio de los componentes de una
-            bomba centrífuga industrial. La propuesta permitirá explorar el diseño
-            de piezas, el ensamblaje y la documentación técnica.
-          </p>
-          <div class="project-process">
-            <div><span>01</span><b>Investigación</b><p>Funcionamiento y componentes principales.</p></div>
-            <div><span>02</span><b>Modelado CAD</b><p>Carcasa, impulsor, eje y componentes.</p></div>
-            <div><span>03</span><b>Ensamblaje</b><p>Relación entre piezas y despiece técnico.</p></div>
-            <div><span>04</span><b>Documentación</b><p>Planos y especificaciones a desarrollar.</p></div>
-          </div>
-          <div class="project-tags"><span>CAD</span><span>Diseño mecánico</span><span>Ensamblaje</span><span>Documentación técnica</span></div>
-        </div>
-      </article>
 
-      <!-- PROJECT 04 -->
-      <article class="project">
-        <div class="project-visual skid-visual">
-          <div class="project-number">04 / 04</div>
-          <div class="visual-placeholder">
-            <span>ESPACIO PARA FUTURO MODELO 3D</span>
-            <small>Skid industrial · Proyecto conceptual</small>
-          </div>
-          <div class="project-category">INDUSTRIAL EQUIPMENT · FUTURO PROYECTO</div>
-        </div>
-        <div class="project-details">
-          <div class="project-title-row">
+        </article>
+
+
+        <!-- PROJECT 4 -->
+        <article class="project-card reveal">
+
+          <a href="#" class="project-image-link">
+            <div class="project-image-box">
+              <img
+                src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1000&q=85"
+                alt="Tecnología aplicada a la industria"
+                class="project-image"
+              >
+              <span class="project-number">04 / 04</span>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+
+          <div class="project-info">
             <div>
-              <p class="eyebrow">PROYECTO PERSONAL · PLANIFICADO</p>
-              <h3>Skid industrial modular</h3>
+              <span class="project-category">INDUSTRIAL DEVELOPMENT · CONCEPTUAL</span>
+              <h3>Soluciones industriales</h3>
+              <p>
+                Exploración de sistemas, equipos y soluciones
+                aplicadas a sectores productivos y energéticos.
+              </p>
             </div>
-            <span class="project-type">04</span>
+            <span class="project-year">EN DESARROLLO</span>
           </div>
-          <p class="project-description">
-            Propuesta conceptual de un sistema modular para integrar equipos y
-            componentes industriales sobre una estructura común, tomando como
-            referencia aplicaciones del sector energético.
-          </p>
-          <div class="project-process">
-            <div><span>01</span><b>Investigación</b><p>Identificación de equipos y función del sistema.</p></div>
-            <div><span>02</span><b>Distribución</b><p>Organización de componentes y conexiones.</p></div>
-            <div><span>03</span><b>Modelado</b><p>Estructura, equipos y disposición general.</p></div>
-            <div><span>04</span><b>Presentación</b><p>Modelo 3D, vistas y documentación conceptual.</p></div>
-          </div>
-          <div class="project-tags"><span>Equipos industriales</span><span>Modelado 3D</span><span>Oil & Gas</span><span>Diseño conceptual</span></div>
-        </div>
-      </article>
 
-      <p class="disclaimer">
-        Los proyectos 03 y 04 son ideas planificadas para desarrollar durante la formación
-        en Ingeniería Mecánica. No representan trabajos ejecutados ni diseños validados
-        para fabricación. Las áreas de imagen son espacios para incorporar material propio.
+        </article>
+
+      </div>
+
+      <p class="projects-note">
+        * Los proyectos conceptuales se incorporarán a medida que avance
+        la formación en Ingeniería Mecánica.
       </p>
+
     </section>
 
-    <!-- ABOUT -->
-    <section class="about" id="perfil">
-      <div class="section about-grid">
-        <div class="about-heading">
-          <p class="eyebrow">02 — PERFIL</p>
-          <h2>Una mirada<br>que integra<br><em>diseño e ingeniería.</em></h2>
-        </div>
-        <div class="about-content">
-          <p class="about-lead">
+
+    <!-- ABOUT + AREAS -->
+    <section class="about-section section-padding" id="about">
+
+      <div class="about-grid">
+
+        <div class="about-main reveal">
+          <span class="eyebrow">02 / ABOUT ME</span>
+
+          <h2>
+            Entre el diseño,<br>
+            la ingeniería y la<br>
+            <em>innovación.</em>
+          </h2>
+
+          <p>
             Soy Diseñadora de Productos, graduada de la Universidad de Palermo,
-            y estudiante de Ingeniería Mecánica en la Facultad de Ingeniería
-            de la Universidad de Buenos Aires.
+            y estudiante de Ingeniería Mecánica en la Universidad de Buenos Aires.
           </p>
+
           <p>
             Mi formación combina diseño y desarrollo de productos, modelado 3D,
-            materiales y conocimientos de negocios y tecnología. También cuento
-            con formación en análisis de datos.
+            materiales, tecnología y negocios. También cuento con formación
+            en análisis de datos.
           </p>
+
           <p>
-            Me interesa el diseño y desarrollo de máquinas, equipos y soluciones
-            industriales, integrando criterios de ingeniería, diseño y procesos
-            de fabricación.
+            Me interesa integrar el pensamiento de diseño con herramientas
+            técnicas para desarrollar productos, equipos y soluciones
+            que respondan a necesidades concretas de la industria.
           </p>
-          <p>
-            Tengo especial interés en la industria energética, particularmente
-            en los sectores de petróleo y gas, y en el desarrollo de soluciones
-            tecnológicas aplicadas a entornos industriales.
-          </p>
-          <a href="https://www.linkedin.com/in/victoria-hoffmann-b81272275/" target="_blank" rel="noreferrer" class="button-text">Conectar en LinkedIn ↗</a>
+
+          <a href="#contact" class="text-link">
+            CONOCER MÁS <span>↗</span>
+          </a>
         </div>
+
+
+        <div class="about-side reveal">
+
+          <div class="about-photo">
+            <img
+              src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=900&q=85"
+              alt="Entorno de trabajo y desarrollo"
+            >
+          </div>
+
+          <div class="about-caption">
+            <span>DESIGN THINKING</span>
+            <span>TECHNICAL MINDSET</span>
+          </div>
+
+          <div class="areas-list">
+            <span class="eyebrow">AREAS OF INTEREST</span>
+
+            <div class="area-item">
+              <span>01</span>
+              <p>Diseño y desarrollo de productos</p>
+              <span>↗</span>
+            </div>
+
+            <div class="area-item">
+              <span>02</span>
+              <p>Ingeniería mecánica</p>
+              <span>↗</span>
+            </div>
+
+            <div class="area-item">
+              <span>03</span>
+              <p>Modelado 3D y CAD</p>
+              <span>↗</span>
+            </div>
+
+            <div class="area-item">
+              <span>04</span>
+              <p>Energía e industria</p>
+              <span>↗</span>
+            </div>
+
+          </div>
+        </div>
+
       </div>
     </section>
 
-    <!-- EDUCATION / TOOLKIT -->
-    <section class="education section" id="formacion">
-      <div class="section-header">
+
+    <!-- PROCESS -->
+    <section class="process-section section-padding" id="process">
+
+      <div class="section-heading reveal">
         <div>
-          <p class="eyebrow">03 — FORMACIÓN Y HERRAMIENTAS</p>
-          <h2>Conocimientos<span class="blue">.</span></h2>
+          <span class="eyebrow">03 / MY APPROACH</span>
+          <h2>Del concepto al <em>desarrollo.</em></h2>
         </div>
-        <p class="section-intro">Una formación interdisciplinaria en evolución, con foco en diseño, tecnología y desarrollo técnico.</p>
+
+        <p>
+          Un enfoque que combina investigación, pensamiento
+          de diseño y análisis técnico.
+        </p>
       </div>
 
-      <div class="education-grid">
-        <div class="education-block">
-          <span class="block-number">01 / EDUCACIÓN</span>
-          <div class="education-entry">
-            <span>2027 — ACTUALIDAD</span>
+
+      <div class="process-grid">
+
+        <div class="process-item reveal">
+          <span class="process-number">01</span>
+          <div class="process-line"></div>
+          <h3>Investigar</h3>
+          <p>
+            Comprender el contexto, identificar necesidades
+            y definir el problema.
+          </p>
+        </div>
+
+        <div class="process-item reveal">
+          <span class="process-number">02</span>
+          <div class="process-line"></div>
+          <h3>Conceptualizar</h3>
+          <p>
+            Explorar alternativas, desarrollar ideas
+            y evaluar posibles soluciones.
+          </p>
+        </div>
+
+        <div class="process-item reveal">
+          <span class="process-number">03</span>
+          <div class="process-line"></div>
+          <h3>Desarrollar</h3>
+          <p>
+            Trabajar sobre la forma, los materiales,
+            los mecanismos y el modelado.
+          </p>
+        </div>
+
+        <div class="process-item reveal">
+          <span class="process-number">04</span>
+          <div class="process-line"></div>
+          <h3>Evaluar</h3>
+          <p>
+            Analizar la propuesta, revisar decisiones
+            y mejorar el resultado.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- EDUCATION AND TOOLKIT -->
+    <section class="background-section section-padding">
+
+      <div class="background-grid">
+
+        <div class="education-column reveal">
+          <span class="eyebrow">04 / EDUCATION</span>
+          <h2>Formación <em>académica.</em></h2>
+
+          <div class="timeline-item">
+            <span class="timeline-date">2027 — ACTUALIDAD</span>
             <h3>Ingeniería Mecánica</h3>
-            <p>Facultad de Ingeniería · Universidad de Buenos Aires</p>
+            <p>Universidad de Buenos Aires · FIUBA</p>
           </div>
-          <div class="education-entry">
-            <span>GRADUADA</span>
+
+          <div class="timeline-item">
+            <span class="timeline-date">GRADUADA</span>
             <h3>Diseñadora de Productos</h3>
             <p>Universidad de Palermo</p>
           </div>
-          <div class="education-entry">
-            <span>2026 — 2027</span>
+
+          <div class="timeline-item">
+            <span class="timeline-date">2026 — 2027</span>
             <h3>Análisis de Datos</h3>
             <p>Coderhouse</p>
           </div>
         </div>
 
-        <div class="education-block toolkit-block">
-          <span class="block-number">02 / SOFTWARE & SKILLS</span>
-          <div class="skill-group">
-            <h3>Diseño y modelado</h3>
-            <p>Fusion 360 <span>·</span> SketchUp <span>·</span> KeyShot</p>
+
+        <div class="toolkit-column reveal">
+          <span class="eyebrow">05 / TOOLKIT</span>
+          <h2>Herramientas.</h2>
+
+          <p class="toolkit-intro">
+            Software y herramientas incorporadas en mi formación
+            y experiencia en diseño y tecnología.
+          </p>
+
+          <div class="toolkit-group">
+            <span>3D & PRODUCT DEVELOPMENT</span>
+            <div class="tool-tags">
+              <span>Fusion 360</span>
+              <span>SketchUp</span>
+              <span>KeyShot</span>
+            </div>
           </div>
-          <div class="skill-group">
-            <h3>Diseño y desarrollo</h3>
-            <p>Product Design <span>·</span> UX/UI <span>·</span> Materiales <span>·</span> Modelado 3D</p>
+
+          <div class="toolkit-group">
+            <span>DESIGN & VISUALIZATION</span>
+            <div class="tool-tags">
+              <span>Photoshop</span>
+              <span>Illustrator</span>
+              <span>Figma</span>
+            </div>
           </div>
-          <div class="skill-group">
-            <h3>Tecnología y datos</h3>
-            <p>HTML <span>·</span> CSS <span>·</span> JavaScript <span>·</span> Análisis de datos</p>
+
+          <div class="toolkit-group">
+            <span>TECHNOLOGY & DATA</span>
+            <div class="tool-tags">
+              <span>Excel</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
           </div>
-          <div class="skill-group">
-            <h3>Ingeniería</h3>
-            <p>Diseño mecánico <span>·</span> Sistemas <span>·</span> Dibujo técnico</p>
-            <small>En formación</small>
-          </div>
+
         </div>
+
       </div>
     </section>
+
 
     <!-- CONTACT -->
-    <section class="contact" id="contacto">
-      <div class="section contact-inner">
-        <p class="eyebrow">04 — CONTACTO</p>
-        <h2>Ideas que toman<br><em>forma.</em></h2>
-        <p>Abierta a conectar con profesionales, equipos y proyectos vinculados al diseño, la ingeniería y el desarrollo industrial.</p>
-        <div class="contact-links">
-          <a href="https://www.linkedin.com/in/victoria-hoffmann-b81272275/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <a href="mailto:TU-EMAIL@ejemplo.com">Email ↗</a>
+    <section class="contact-section section-padding" id="contact">
+
+      <div class="contact-banner reveal">
+
+        <div class="contact-icon">✉</div>
+
+        <div class="contact-message">
+          <span class="eyebrow">LET'S CONNECT</span>
+          <h2>Construyamos algo <em>significativo.</em></h2>
         </div>
-        <small>Recordá reemplazar TU-EMAIL@ejemplo.com por tu correo.</small>
+
+        <a href="mailto:TU-EMAIL@ejemplo.com" class="contact-button">
+          CONTACTAR <span>↗</span>
+        </a>
+
       </div>
+
     </section>
+
   </main>
 
-  <footer class="footer section">
-    <a class="logo" href="#inicio">VH<span>.</span></a>
-    <span>© <span id="year"></span> Victoria Hoffmann</span>
-    <a href="#inicio">Volver arriba ↑</a>
+
+  <!-- FOOTER -->
+  <footer class="footer section-padding">
+
+    <div class="footer-brand">
+      <a href="#home" class="footer-logo">VH.</a>
+      <span>DESIGN · ENGINEERING · DEVELOPMENT</span>
+    </div>
+
+    <div class="footer-details">
+      <a href="mailto:TU-EMAIL@ejemplo.com">TU-EMAIL@ejemplo.com</a>
+      <a href="https://www.linkedin.com/in/victoria-hoffmann-b81272275/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+      <a href="https://portfolio-victoriahoffmann.my.canva.site" target="_blank" rel="noopener noreferrer">PREVIOUS PORTFOLIO ↗</a>
+    </div>
+
+    <p class="copyright">
+      © 2027 VICTORIA HOFFMANN · BUENOS AIRES, ARGENTINA
+    </p>
+
   </footer>
 
   <script src="script.js"></script>
